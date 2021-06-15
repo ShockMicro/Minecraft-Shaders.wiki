@@ -1,4 +1,7 @@
-### Welcome to the Minecraft Shaders guide!
-Here, you'll be able to find which shaders do what, with visual examples to help. You can also download examples from the main repository.
+# Welcome to the Minecraft Shaders guide!
+Here, you'll be able to find which shaders do what, with visual examples to help. Look at the sidebar or down below to navigate.
 
-I might also do more advanced guides diving into exactly what some of these shaders are doing, but as of right now, I think I'll just stick to the basics.
+# Core Shaders
+This section covers what core shaders there are and a few things you can do with them.
+### [List of Core Shaders](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Core-Shaders)
+### [Isolating certain elements](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Isolating-certain-elements)
