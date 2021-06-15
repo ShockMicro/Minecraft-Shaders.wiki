@@ -20,6 +20,7 @@ Handles a few different things:
 * The background of tooltips,
 * The transparent lower hemisphere overlay on the sky approximately between times 11315 to 14150 (sunset) and 21830 to 24670 (sunrise),
 * The black bars on the sides when scoped in with a spyglass.
+
 For UI elements, Position is the screen size divided by the GUI scale. E.g. 1920x1080 with GUI scale 3 means Position for x will be [0,640] and for y [0,360].
 
 ### position_tex
@@ -94,6 +95,7 @@ Handles a few different things:
 * The ears on the Deadmau5 skin,
 * The bottom skin layer of the first-person hand,
 * The conduit item in the inventory.
+
 With item frames, the item frame entity itself is part of the shader, however, items on it are not. Only the filled-in parts of maps placed on an item frame are part of the shader.
 
 ### entity_translucent_cull
