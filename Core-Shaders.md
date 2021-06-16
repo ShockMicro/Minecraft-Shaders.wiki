@@ -206,7 +206,7 @@ Used in the death animation of the dragon. Seemingly only affects the dragon’s
 ![](https://github.com/ShockMicro/Minecraft-Shaders/blob/main/explanation_screenshots/rendertype_entity_alpha.png)
 
 ### water_mask
-Hides the water in a boat. Changing the color does have an effect, but changing the position does.
+Hides the water in a boat. Changing the color doesn't have an effect, but changing the position does.
 
 ![](https://github.com/ShockMicro/Minecraft-Shaders/blob/main/explanation_screenshots/rendertype_water_mask.png)
 
