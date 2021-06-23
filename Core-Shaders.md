@@ -240,7 +240,7 @@ The nameplates of players and entities with custom names.
 ![](https://github.com/ShockMicro/Minecraft-Shaders/blob/main/explanation_screenshots/rendertype_text_see_through.png)
 
 # Unknown Shaders
-These are shaders that exist in the files that we do not currently know the purpose of. More testing is needed for these.
+These are shaders that exist in the files that we do not currently know the purpose of. More testing is needed for these. If you would like to help test these, try setting the FragColor or VertexColor to vec4(1.0, 0.0, 0.0, 1.0) in case you're able to find their use.
 
 ### block
 Has 2 ins (`UV0` and `UV2`) and 2 outs (`texCoord0` and `texCoord2`), no math other than what’s included in most other shaders. Not observed ingame, may only be used as a base.
