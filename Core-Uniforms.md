@@ -1,5 +1,4 @@
-# Core Uniforms
-This page lists and attempts to describe all uniforms used in core shaders
+Uniforms are variables passed to core shaders that help determine their behavior.
 
 ### GameTime
 GameTime increments indefinitely in core shaders. It seems to be synchronized with the server and thus between players. This can be observed by lagging the server. It has been observed that `fract(GameTime * 1200)` loops around roughly each second.
@@ -25,4 +24,7 @@ A vector representing the xyz coordinates relative the player for each chunk. Th
 A vector representing the dimensions of the screen. If the resolution of Minecraft is 1920x1080, `ScreenSize` will be `vec2(1920.0, 1080.0)`.
 
 ### Light0_Direction
+This uniform seems to be used for shading. It has been observed to always point in the same direction regardless of rotation.
+
+### Light1_Direction
 This uniform seems to be used for shading. It has been observed to always point in the same direction regardless of rotation.
