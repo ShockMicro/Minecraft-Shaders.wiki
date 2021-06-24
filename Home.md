@@ -8,3 +8,7 @@ This section covers what core shaders there are and a few things you can do with
 ### [Uniforms](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Uniforms)
 ### [Includes](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Includes)
 ### [Isolating certain elements](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Isolating-certain-elements)
+
+# Utilities and Examples
+This section contains a few categorized utilities which can also serve as examples of concepts explained above.
+### [Light](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Light-Utilities)
