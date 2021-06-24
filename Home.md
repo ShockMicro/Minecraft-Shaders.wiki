@@ -6,4 +6,5 @@ Here, you'll be able to find which shaders do what, with visual examples to help
 This section covers what core shaders there are and a few things you can do with them.
 ### [List of Core Shaders](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Core-Shaders)
 ### [Core Uniforms](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Core-Uniforms)
+### [Includes](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Includes)
 ### [Isolating certain elements](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Isolating-certain-elements)
