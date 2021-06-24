@@ -11,7 +11,7 @@ Contains two functions:
 * `minecraft_sample_lightmap()`:  Controls the light of blocks. Two values are passed in, the `lightMap` and the `uv`. `lightMap` is a sampler2D that holds all of the color data of the lightmap, and `uv` contains the light level. The x value of `uv` is the block light times 16, and the y value is the sky light times 16.
 
 ### matrix
-Contains one function: `mat2_rotate_z()`, which rotates a `mat2` variable on its z-axis. Doesn't seem to be used in vanilla.
+Contains one function: `mat2_rotate_z()`, which rotates a `mat2` variable on its z-axis. Used in the fragment shader for the end portal image.
 
 ### projection
-Contains one function: `projection_from_position()`, which when tested on `rendertype_solid`, quartered the size of every solid block on the x and y axis. Used in rendering the end portal image.
+Contains one function: `projection_from_position()`, which projects an image from a position. Used in the vertex shader for the end portal image.
