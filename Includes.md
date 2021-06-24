@@ -14,4 +14,4 @@ Contains two functions:
 Contains one function: `mat2_rotate_z()`, which rotates a `mat2` variable on its z-axis. Doesn't seem to be used in vanilla.
 
 ### projection
-Contains one function: `projection_from_position()`, which when tested on `rendertype_solid`, quartered the size of every solid block on the x and y axis. Doesn't seem to be used in vanilla.
+Contains one function: `projection_from_position()`, which when tested on `rendertype_solid`, quartered the size of every solid block on the x and y axis. Used in rendering the end portal image.
