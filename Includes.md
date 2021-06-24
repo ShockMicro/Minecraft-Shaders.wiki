@@ -8,7 +8,7 @@ Contains two functions:
 ### light
 Contains two functions: 
 * `minecraft_mix_light()`: Controls the light of entities and items in the inventory. Does not seem to use any lightmap data, in favor of doing a similar calculation to `minecraft_sample_lightmap()` in the entity shader itself.
-* `minecraft_sample_lightmap()`:  Controls the light of blocks. Two values are passed in, the `lightMap` and the `uv`. `lightMap` is a sampler2D that holds all of the color data of the lightmap, and `uv` contains the light level. The x value of `uv` is the block light times 16, and the y value is the sky light times 16.
+* `minecraft_sample_lightmap()`:  Controls the light of blocks. Two values are passed in, the `lightMap` and the `uv`. `lightMap` is a sampler2D that holds all of the color data of the lightmap, and `uv` contains the light level. The x value of `uv` is the block light times 16, and the y value is the sky light times 16. GUI elements such as text or items in the inventory, when altered to use the function, seem to use both a block and sky light of 15.
 
 ### matrix
 Contains one function: `mat2_rotate_z()`, which rotates a `mat2` variable on its z-axis. Used in the fragment shader for the end portal image.
