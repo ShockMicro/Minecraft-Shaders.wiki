@@ -12,3 +12,4 @@ This section covers what core shaders there are and a few things you can do with
 # Utilities and Examples
 This section contains a few categorized utilities which can also serve as examples of concepts explained above.
 ### [Light](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Light-Utilities)
+### [Community-Made](https://github.com/ShockMicro/Minecraft-Shaders/wiki/Community-Utilities)
