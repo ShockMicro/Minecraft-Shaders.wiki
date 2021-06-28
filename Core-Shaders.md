@@ -7,7 +7,7 @@ There are a good amount of shaders that are not prefixed with `rendertype_`. The
 Blit copies one buffer to another, but this shader cannot be edited with resource packs.
 
 ### particle
-Renders all particles. The alpha value specified in the shader will override the particle’s inbuilt transparency e.g. in the sneeze particle.
+Renders all particles. For some particles, the alpha value specified in the shader will override the particle’s inbuilt transparency e.g. in the sneeze particle. Others, like the splash particle, don't seem to allow this. More testing needed.
 
 ### position
 Determines the color of the sky.
