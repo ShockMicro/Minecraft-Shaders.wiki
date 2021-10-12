@@ -108,7 +108,7 @@ All entities, guardian beams, and shulker boxes (both placed and in inventory).
 ![](https://github.com/ShockMicro/Minecraft-Shaders/blob/main/explanation_screenshots/rendertype_entity_cutout_no_cull.png) ![](https://github.com/ShockMicro/Minecraft-Shaders/blob/main/explanation_screenshots/rendertype_entity_cutout_no_cull_2.png)
 
 ### entity_translucent
-Translucent entities and parts of entities: slimes, players (possibly outer layers of player skins?), markings on horses, shulker bullets, elder guardian particle effect. 
+Translucent entities and parts of entities: slimes, players, markings on horses, shulker bullets, elder guardian particle effect. 
 
 ![](https://github.com/ShockMicro/Minecraft-Shaders/blob/main/explanation_screenshots/rendertype_entity_translucent.png) ![](https://github.com/ShockMicro/Minecraft-Shaders/blob/main/explanation_screenshots/rendertype_entity_translucent_2.png)
 
@@ -176,7 +176,8 @@ Skulls on entities and as an item. Also renders Shulker shells.
 ![](https://github.com/ShockMicro/Minecraft-Shaders/blob/main/explanation_screenshots/rendertype_entity_cutout_no_cull_z_offset_2.png)
 
 ### entity_cutout
-Items in the inventory, head (e.g. of armor stands) hand that are blocks (not flat textures)? Doesn’t seem to work with Shulker boxes. Also targets chests in minecarts.
+Block items in the inventory or hand/head of an entity. Does not include Shulker boxes (see `entity_cutout_no_cull
+`), but does include chests in minecarts.
 
 ![](https://github.com/ShockMicro/Minecraft-Shaders/blob/main/explanation_screenshots/rendertype_entity_cutout.png)
 
