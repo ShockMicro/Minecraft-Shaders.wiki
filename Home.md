@@ -1,6 +1,6 @@
 # Welcome to the Minecraft Shaders guide!
 Here, you'll be able to find which shaders do what, with visual examples to help. Look at the sidebar or down below to navigate.
-This wiki is a bit old - you can find a link to a newer one (which you can actually pull request to this time!) [here](https://github.com/McTsts/Minecraft-Shaders-Wiki)! The new one has a bit of extra information, but I believe there are still a few things that are only on this one.
+This wiki is a bit old - you can find a link to a newer one (which you can actually pull request to this time) [here](https://github.com/McTsts/Minecraft-Shaders-Wiki)! The new one has a bit of extra information, but I believe there are still a few things that are only on this one.
 
 # Core Shaders
 This section covers what core shaders there are and a few things you can do with them.
